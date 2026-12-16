@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { categories } from '../data/catalog';
+import { allDishes, categories } from '../data/catalog';
 
 export function Footer() {
   return (
@@ -23,7 +23,7 @@ export function Footer() {
           <div>
             <h3 className="footer-heading">Explore Food</h3>
             <ul className="footer-links">
-              <li><Link to="/explore">All 33 Dishes</Link></li>
+              <li><Link to="/explore">All {allDishes.length} Dishes</Link></li>
               <li><Link to="/regions">Regional Food Map</Link></li>
               <li><Link to="/culture">Festivals & Ingredients</Link></li>
               <li><Link to="/recipes">Traditional Recipes</Link></li>
@@ -58,6 +58,24 @@ export function Footer() {
         <div className="footer-bottom">
           <span>© 2026 Nepal Food Explorer · Crafted with respect for Nepal&apos;s diverse communities.</span>
           <span className="devanagari" style={{ color: 'var(--beige)' }}>अतिथि देवो भव: · स्वाद र आतिथ्यता</span>
+        </div>
+
+        <div
+          style={{
+            marginTop: '1.35rem',
+            paddingTop: '1.15rem',
+            borderTop: '1px solid rgba(246, 241, 232, 0.1)',
+            textAlign: 'center',
+            fontSize: '0.78rem',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            color: 'var(--beige)',
+          }}
+        >
+          Proudly designed and developed by{' '}
+          <strong style={{ color: 'var(--ivory)', fontWeight: 600, letterSpacing: '0.18em' }}>
+            VAYU TECHNOLOGY LABS
+          </strong>
         </div>
       </div>
     </footer>

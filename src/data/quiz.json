@@ -57,10 +57,26 @@
   },
   {
     "id": 8,
-    "question": "What cooling dish is traditionally shared in the fields on Asar 15 (National Paddy Day) during monsoon rice transplanting?",
-    "options": ["Sel Roti and Aloo Achar", "Dahi Chiura (Yogurt and Beaten Rice)", "Buckwheat Dhido and Gundruk", "Sukuti and Chiura"],
+    "question": "Which crisp, hand-stamped whole-wheat and jaggery cookie is offered along rivers and ponds during Chhath Parva in Nepal's Terai?",
+    "options": ["Lakhamari", "Thekuwa", "Khapse", "Batuk"],
     "correctIndex": 1,
-    "explanation": "On Asar 15 (Ropain), farmers pause from transplanting paddy seedlings to eat cooling bowls of dahi chiura—flaky beaten rice mixed with thick curd, often alongside ripe summer mangoes.",
-    "relatedSlug": "dal-bhat-tarkari"
+    "explanation": "Thekuwa—whole wheat bound with dark jaggery, fennel, coconut, and pure ghee and pressed on carved wooden molds—is the signature sacred offering of Chhath Parva.",
+    "relatedSlug": "thekuwa"
+  },
+  {
+    "id": 9,
+    "question": "Which crisp twisted mountain pastry is stacked into festive altar towers during Tamu, Sonam, and Gyalpo Lhosar?",
+    "options": ["Khapse", "Chatamari", "Sel Roti", "Jerry Swari"],
+    "correctIndex": 0,
+    "explanation": "Khapse are delicately sweetened, hand-twisted fried pastries prepared across Sherpa, Tamang, and Gurung communities to greet guests with butter tea throughout Lhosar.",
+    "relatedSlug": "khapse"
+  },
+  {
+    "id": 10,
+    "question": "What signature nutty ingredient thickens the gravy of indigenous Tharu Ghonghi (freshwater snails) in Nepal's Terai plains?",
+    "options": ["Roasted buckwheat flour", "Ground toasted flaxseed (aalas)", "Crushed yak cheese", "Fermented soybeans"],
+    "correctIndex": 1,
+    "explanation": "Toasted flaxseeds (aalas / teesi) ground into a rich paste give traditional Tharu Ghonghi its glossy body and warm, nutty flavour.",
+    "relatedSlug": "ghonghi"
   }
 ]

@@ -124,6 +124,62 @@ function ArchivalVectorArt({ variant, tone }) {
           <path d="M50 104C70 92 110 92 130 104" stroke={subtle} strokeWidth="1.2" />
         </svg>
       );
+    case 'thekuwa':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <ellipse cx="90" cy="70" rx="52" ry="34" stroke={stroke} strokeWidth="1.5" />
+          <line x1="48" y1="70" x2="132" y2="70" stroke={accent} strokeWidth="1.3" />
+          <path d="M64 70L76 50M64 70L76 90M90 70L102 48M90 70L102 92M114 70L122 56M114 70L122 84" stroke={stroke} strokeWidth="1.2" />
+          <ellipse cx="90" cy="70" rx="44" ry="26" stroke={subtle} strokeWidth="1" strokeDasharray="3 3" />
+        </svg>
+      );
+    case 'khapse':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <path d="M40 52C64 36 86 64 90 70C94 76 116 104 140 88" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" />
+          <path d="M40 88C64 104 86 76 90 70C94 64 116 36 140 52" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" />
+          <path d="M48 64C70 54 110 86 132 76" stroke={accent} strokeWidth="1.1" strokeDasharray="3 3" />
+          <circle cx="90" cy="70" r="6" stroke={accent} strokeWidth="1.4" />
+        </svg>
+      );
+    case 'batuk':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <circle cx="76" cy="74" r="34" stroke={stroke} strokeWidth="1.6" />
+          <circle cx="76" cy="74" r="11" stroke={stroke} strokeWidth="1.4" />
+          <circle cx="76" cy="74" r="23" stroke={accent} strokeWidth="1" strokeDasharray="3 3" />
+          <circle cx="118" cy="60" r="24" stroke={subtle} strokeWidth="1.3" />
+          <circle cx="118" cy="60" r="8" stroke={subtle} strokeWidth="1.2" />
+        </svg>
+      );
+    case 'ghonghi':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <path d="M42 96C66 96 108 86 138 46C124 46 84 54 42 96Z" stroke={stroke} strokeWidth="1.5" strokeLinejoin="round" />
+          <path d="M68 88C64 76 72 68 82 68M90 78C86 68 94 60 104 60M110 66C108 58 114 52 122 52" stroke={accent} strokeWidth="1.2" />
+          <ellipse cx="52" cy="92" rx="10" ry="7" transform="rotate(-24 52 92)" stroke={stroke} strokeWidth="1.4" />
+        </svg>
+      );
+    case 'laphing':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <rect x="34" y="48" width="112" height="44" rx="22" stroke={stroke} strokeWidth="1.5" />
+          <line x1="60" y1="48" x2="60" y2="92" stroke={stroke} strokeWidth="1.2" />
+          <line x1="86" y1="48" x2="86" y2="92" stroke={stroke} strokeWidth="1.2" />
+          <line x1="112" y1="48" x2="112" y2="92" stroke={stroke} strokeWidth="1.2" />
+          <path d="M44 106C68 98 112 98 136 106" stroke={accent} strokeWidth="1.4" />
+          <circle cx="72" cy="70" r="3" fill={accent} />
+          <circle cx="99" cy="66" r="2.5" fill={accent} />
+        </svg>
+      );
+    case 'jerryswari':
+      return (
+        <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">
+          <circle cx="106" cy="74" r="36" stroke={subtle} strokeWidth="1.2" />
+          <path d="M72 72C72 60 88 60 88 72C88 88 58 88 58 72C58 48 102 48 102 72C102 100 44 100 44 72" stroke={accent} strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M106 44C122 50 132 62 132 76" stroke={stroke} strokeWidth="1.2" strokeDasharray="3 3" />
+        </svg>
+      );
     default:
       return (
         <svg viewBox="0 0 180 140" fill="none" aria-hidden="true">

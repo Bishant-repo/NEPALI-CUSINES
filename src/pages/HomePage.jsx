@@ -132,8 +132,8 @@ export function HomePage() {
               </p>
               <div className="hero__aside-meta">
                 <span>7 Regions</span>
-                <span>6 Festivals</span>
-                <span>33 Dishes</span>
+                <span>{festivals.length} Festivals</span>
+                <span>{allDishes.length} Dishes</span>
               </div>
             </motion.aside>
           </div>
@@ -241,7 +241,7 @@ export function HomePage() {
                 </p>
               </div>
               <Link to="/explore" className="text-link">
-                Browse All 33 Dishes <ArrowRight size={15} />
+                Browse All {allDishes.length} Dishes <ArrowRight size={15} />
               </Link>
             </div>
           </Reveal>

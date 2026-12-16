@@ -31,6 +31,21 @@
     "imageSmall": "/images/sel-roti-640.webp"
   },
   {
+    "slug": "chhath-parva",
+    "name": "Chhath Parva",
+    "nepaliName": "छठ पर्व",
+    "season": "Late Autumn (November)",
+    "tagline": "Riverside offerings to the setting and rising sun anchored by crisp, hand-stamped jaggery thekuwa.",
+    "description": "Observed with luminous devotion across Nepal's Terai plains—especially around Janakpur's historic ponds and riverbanks—Chhath honors Surya (the Sun) and Chhathi Maiya after the autumn harvest. Devotees observe strict purification and prepare sacred prasad in pure ghee: crisp carved whole-wheat and dark jaggery Thekuwa, jaggery rice pudding (Rasiyaw), soaked spiced chickpeas, and bamboo baskets overflowing with seasonal fruits and sugarcane.",
+    "signatureFoods": [
+      { "name": "Thekuwa", "slug": "thekuwa" },
+      { "name": "Kheer (Rasiyaw)", "slug": "kheer" },
+      { "name": "Terai Bagiya", "slug": "bagiya" }
+    ],
+    "image": "/images/sel-roti.webp",
+    "imageSmall": "/images/sel-roti-640.webp"
+  },
+  {
     "slug": "yomari-punhi",
     "name": "Yomari Punhi",
     "nepaliName": "योमरी पुन्हि",
@@ -47,18 +62,51 @@
   },
   {
     "slug": "maghe-sankranti",
-    "name": "Maghe Sankranti",
-    "nepaliName": "माघे संक्रान्ति",
+    "name": "Maghe Sankranti & Maghi",
+    "nepaliName": "माघे संक्रान्ति / माघी",
     "season": "Mid-January (1st of Magh)",
-    "tagline": "Welcoming longer days with warming ghee, molasses chaku, sesame laddoo, and boiled forest yams.",
-    "description": "Marking the sun's northward journey and the coldest stretch of winter, Maghe Sankranti centers on foods chosen to warm the body. Families share blocks of dark chaku (concentrated sugarcane molasses), clarified ghee, sesame seed sweets (til ko laddoo), boiled sweet potatoes and wild yams (tarul), spinach, and spiced khichadi. In the Terai, Tharu communities celebrate Maghi as their New Year with steamed bagiya, pork curries, and rice wine.",
+    "tagline": "Welcoming longer days with warming ghee, molasses chaku, boiled yams, Magar batuk, and Tharu bagiya.",
+    "description": "Marking the sun's northward journey at the heart of winter, Maghe Sankranti celebrates warming foods across Nepal's diverse communities. Hill households share dark chaku molasses, clarified ghee, sesame laddoo, and boiled forest yams (tarul). Magar families fry golden black-lentil batuk rings with sel roti, while Tharu communities across the Terai celebrate Maghi as their New Year with steamed bagiya, ghonghi, and festive curries.",
     "signatureFoods": [
+      { "name": "Batuk", "slug": "batuk" },
       { "name": "Terai Bagiya", "slug": "bagiya" },
-      { "name": "Dhido & Gundruk", "slug": "dhido-gundruk" },
-      { "name": "Kheer", "slug": "kheer" }
+      { "name": "Ghonghi", "slug": "ghonghi" },
+      { "name": "Dhido & Gundruk", "slug": "dhido-gundruk" }
     ],
     "image": "/images/dhido-gundruk.webp",
     "imageSmall": "/images/dhido-gundruk-640.webp"
+  },
+  {
+    "slug": "lhosar",
+    "name": "Lhosar (Tamu, Sonam & Gyalpo)",
+    "nepaliName": "ल्होसार",
+    "season": "Winter – Early Spring (Dec – Mar)",
+    "tagline": "Himalayan New Year tables piled with twisted golden khapse, nine-ingredient guthuk, and steaming stews.",
+    "description": "Celebrated across Nepal's mountain and hill communities—Tamu Lhosar by Gurungs in late December, Sonam Lhosar by Tamangs and western Sherpas, and Gyalpo Lhosar by Sherpa and Tibetan Buddhist communities in February/March—Lhosar welcomes renewal with prayer flags and hearthside hospitality. Families clean kitchens, gather on New Year's Eve over nine-ingredient noodle soup (Guthuk), and pile household altars high with crisp twisted Khapse pastries, butter tea, and barley chhyang.",
+    "signatureFoods": [
+      { "name": "Khapse", "slug": "khapse" },
+      { "name": "Shyakpa (Sherpa Stew)", "slug": "shyakpa" },
+      { "name": "Himalayan Thukpa", "slug": "thukpa" },
+      { "name": "Sel Roti", "slug": "sel-roti" }
+    ],
+    "image": "/images/mustang-detail.webp",
+    "imageSmall": "/images/mustang-detail-640.webp"
+  },
+  {
+    "slug": "sithi-nakha",
+    "name": "Sithi Nakha",
+    "nepaliName": "सिथि नखः",
+    "season": "Pre-Monsoon (May – June)",
+    "tagline": "Newar ecological celebration of stone spouts and wells, honored with six lentil varieties of wo and chatamari.",
+    "description": "Observed on the sixth day of the bright fortnight of Jestha right before the summer monsoon arrives, Sithi Nakha is one of Nepal's oldest community environmental festivals. Neighborhoods gather at dawn to clear silt from historic stone water spouts (hitis), wells, and ponds. Afterward, families offer and feast upon protein-rich Newari delicacies—especially plain and topped Wo/Bara crafted from six distinct lentils alongside lacy rice-flour Chatamari.",
+    "signatureFoods": [
+      { "name": "Wo", "slug": "wo" },
+      { "name": "Bara", "slug": "bara" },
+      { "name": "Chatamari", "slug": "chatamari" },
+      { "name": "Haku Choila", "slug": "choila" }
+    ],
+    "image": "/images/bara.webp",
+    "imageSmall": "/images/bara-640.webp"
   },
   {
     "slug": "asar-15",
@@ -89,5 +137,21 @@
     ],
     "image": "/images/kwati.webp",
     "imageSmall": "/images/kwati-640.webp"
+  },
+  {
+    "slug": "teej",
+    "name": "Teej & Dar Khane Din",
+    "nepaliName": "तीज / दर खाने दिन",
+    "season": "Late Monsoon (August – September)",
+    "tagline": "Crimson saris, monsoon songs, and joyous late-evening Dar feasts of cardamom kheer and spiced potatoes.",
+    "description": "On the eve of Haritalika Teej—known as Dar Khane Din—women gather in maternal homes dressed in vibrant red and green to sing, dance, and share a generous late-evening meal before the following day's fast. Traditional Dar tables celebrate rich, comforting Nepali home cooking: slow-simmered cardamom Kheer, fragrant ghee-toasted rice (Dhakane), spicy sesame potato achar, tender seasonal vegetables, thick curd, and sweet seasonal fruit.",
+    "signatureFoods": [
+      { "name": "Kheer", "slug": "kheer" },
+      { "name": "Sel Roti", "slug": "sel-roti" },
+      { "name": "Palpali Chukauni", "slug": "chukauni" },
+      { "name": "Masala Chiya", "slug": "chiya" }
+    ],
+    "image": "/images/chiya-detail.webp",
+    "imageSmall": "/images/chiya-detail-640.webp"
   }
 ]

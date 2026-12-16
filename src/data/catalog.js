@@ -1,19 +1,20 @@
 import dishesCore from './dishesCore.json';
 import dishesSecondary from './dishesStreetSweetsRegional.json';
+import dishesExpanded from './dishesExpanded.json';
 import regions from './regions.json';
 import festivals from './festivals.json';
 import ingredients from './ingredients.json';
 import stories from './stories.json';
 import quiz from './quiz.json';
 
-export const allDishes = [...dishesCore, ...dishesSecondary];
+export const allDishes = [...dishesCore, ...dishesSecondary, ...dishesExpanded];
 
 export const categories = [
   {
     id: 'Traditional',
     title: 'Traditional Dishes',
     nepali: 'परम्परागत खाना',
-    blurb: 'Everyday brass thalis, mountain buckwheat dhido, fermented broths, and festive rice breads.',
+    blurb: 'Everyday brass thalis, mountain buckwheat dhido, Sherpa stews, fermented broths, and festive rice breads.',
     image: '/images/dal-bhat-tarkari.webp',
     imageSmall: '/images/dal-bhat-tarkari-640.webp',
   },
@@ -29,7 +30,7 @@ export const categories = [
     id: 'Street Food',
     title: 'Street Food',
     nepali: 'सडक परिकार',
-    blurb: 'Steaming momo baskets, charcoal-grilled sekuwa skewers, tangy chatpate cones, and bustling tea-shop samosas.',
+    blurb: 'Steaming momo baskets, Boudha cold laphing, charcoal-grilled sekuwa skewers, tangy chatpate cones, and crisp samosas.',
     image: '/images/sekuwa-detail.webp',
     imageSmall: '/images/sekuwa-detail-640.webp',
   },
@@ -37,7 +38,7 @@ export const categories = [
     id: 'Sweets & Desserts',
     title: 'Sweets & Desserts',
     nepali: 'मिठाई र गुलियो',
-    blurb: 'Golden rings of sel roti, molten chaku yomari, Bhaktapur clay-pot juju dhau, and cardamom kheer.',
+    blurb: 'Golden sel roti, Chhath thekuwa, Lhosar khapse, molten chaku yomari, Bhaktapur juju dhau, and jerry swari.',
     image: '/images/yomari.webp',
     imageSmall: '/images/yomari-640.webp',
   },

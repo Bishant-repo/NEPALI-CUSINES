@@ -9,7 +9,7 @@ import { usePageMeta } from '../hooks/usePageMeta';
 export function ExplorePage() {
   usePageMeta(
     'Explore Nepali Foods',
-    'Search and filter 33 authentic Nepali dishes across traditional thalis, Newari cuisine, street food, sweets, drinks, and regional specialties.'
+    'Search and filter 40 authentic Nepali dishes across traditional thalis, Newari cuisine, street food, sweets, drinks, and regional specialties.'
   );
 
   const [searchParams, setSearchParams] = useSearchParams();
