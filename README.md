@@ -40,7 +40,7 @@ npm run preview  # Preview dist/ locally
    - **Framework preset**: `Vite`
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
-3. SPA routing (`public/_redirects`), immutable static asset caching (`public/_headers`), `public/robots.txt`, and `public/sitemap.xml` are already bundled into `dist/`.
+3. SPA fallback routing is handled natively by Cloudflare (no `404.html` or `_redirects` loop rule needed), while immutable static asset caching (`public/_headers`), `public/robots.txt`, and `public/sitemap.xml` are bundled into `dist/`.
 
 ## Adding More Dish Photographs
 
