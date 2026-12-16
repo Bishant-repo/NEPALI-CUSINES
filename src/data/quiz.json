@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "question": "Which wild Himalayan herb is traditionally bloomed in hot clarified ghee to give Thakali black lentil dal its signature aroma?",
+    "options": ["Jimbu (Allium hypsistum)", "Cardamom (Alaichi)", "Bay leaf (Tejpatta)", "Fenugreek (Methi)"],
+    "correctIndex": 0,
+    "explanation": "Jimbu is a dried alpine allium harvested above 3,500 meters in Mustang and Dolpo. Tempered briefly in sizzling ghee, it gives Thakali kalo dal its delicate chive-and-onion fragrance.",
+    "relatedSlug": "thakali-khana"
+  },
+  {
+    "id": 2,
+    "question": "What makes traditional Nepali gundruk fermentation distinct from sauerkraut or kimchi?",
+    "options": ["It is smoked over pine needles", "It is fermented without adding salt", "It is aged in yak milk whey", "It is roasted before fermentation"],
+    "correctIndex": 1,
+    "explanation": "Gundruk undergoes natural lactic-acid fermentation completely without salt. Wilted mustard or radish leaves are packed tightly into clay jars or lined pits, fermented, and then sun-dried.",
+    "relatedSlug": "gundruk-ko-jhol"
+  },
+  {
+    "id": 3,
+    "question": "During which full-moon festival are steamed fig-shaped rice-flour dumplings filled with melted chaku and sesame traditionally prepared?",
+    "options": ["Janai Purnima", "Yomari Punhi", "Asar 15", "Dashain"],
+    "correctIndex": 1,
+    "explanation": "Yomari Punhi, celebrated on the December full moon by the Newar community, marks the end of the rice harvest with freshly steamed Yomari offered to the goddess of grain.",
+    "relatedSlug": "yomari"
+  },
+  {
+    "id": 4,
+    "question": "Which historic city in the Kathmandu Valley is renowned for producing Juju Dhau, the rich custard-like 'King of Yogurt' set in clay pots?",
+    "options": ["Pokhara", "Bhaktapur", "Tansen", "Janakpur"],
+    "correctIndex": 1,
+    "explanation": "Bhaktapur's dairy artisans slowly reduce rich buffalo milk and culture it in porous unglazed red terracotta pots (kataro), which draw out excess moisture to create Juju Dhau's velvety texture.",
+    "relatedSlug": "juju-dhau"
+  },
+  {
+    "id": 5,
+    "question": "What are the three defining ingredients in a traditional bowl of Nepali Aloo Tama?",
+    "options": ["Potatoes, fermented bamboo shoots, and black-eyed peas", "Potatoes, mustard greens, and roasted soybeans", "Potatoes, sprouted mung beans, and yak butter", "Potatoes, wild mushrooms, and buckwheat"],
+    "correctIndex": 0,
+    "explanation": "Aloo (potatoes), tama (fermented young bamboo shoots), and bodi (black-eyed peas) create a tangy, earthy curry beloved across both Newar feasts and everyday Pahadi kitchens.",
+    "relatedSlug": "aloo-tama"
+  },
+  {
+    "id": 6,
+    "question": "How many varieties of sprouted beans and pulses are traditionally combined to make Kwati on Janai Purnima?",
+    "options": ["Five", "Seven", "Nine", "Twelve"],
+    "correctIndex": 2,
+    "explanation": "Traditional Kwati blends nine sprouted legumes—such as black gram, green mung, chickpeas, field peas, soybeans, and kidney beans—creating a warming monsoon soup tempered with jwano (carom seeds).",
+    "relatedSlug": "kwati"
+  },
+  {
+    "id": 7,
+    "question": "Which warm fermented millet beverage from Eastern Nepal is sipped through a bamboo straw (pipsing) from a wooden vessel?",
+    "options": ["Aila", "Tongba", "Chhyang", "Mohi"],
+    "correctIndex": 1,
+    "explanation": "Tongba is a traditional Limbu and eastern hill beverage made by steeping fermented whole finger millet grains in hot water inside a banded wooden or bamboo vessel, sipped warm through a filtered bamboo straw.",
+    "relatedSlug": "tongba"
+  },
+  {
+    "id": 8,
+    "question": "What cooling dish is traditionally shared in the fields on Asar 15 (National Paddy Day) during monsoon rice transplanting?",
+    "options": ["Sel Roti and Aloo Achar", "Dahi Chiura (Yogurt and Beaten Rice)", "Buckwheat Dhido and Gundruk", "Sukuti and Chiura"],
+    "correctIndex": 1,
+    "explanation": "On Asar 15 (Ropain), farmers pause from transplanting paddy seedlings to eat cooling bowls of dahi chiura—flaky beaten rice mixed with thick curd, often alongside ripe summer mangoes.",
+    "relatedSlug": "dal-bhat-tarkari"
+  }
+]

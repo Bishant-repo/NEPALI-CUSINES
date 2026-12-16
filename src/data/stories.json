@@ -1,0 +1,70 @@
+[
+  {
+    "slug": "ecology-of-dal-bhat",
+    "category": "History & Ecology",
+    "title": "From Terrace to Thali: How Nepal's Geography Shaped Dal Bhat",
+    "nepaliSubtitle": "पहाडदेखि तराईसम्म दाल भातको यात्रा",
+    "readTime": "5 min read",
+    "image": "/images/dal-bhat-tarkari.webp",
+    "imageSmall": "/images/dal-bhat-tarkari-640.webp",
+    "excerpt": "More than a daily meal, the brass thali is an edible map of Nepal's microclimates—shifting quietly from lowland paddy rice and mustard oil to highland buckwheat, jimbu, and fermented greens.",
+    "paragraphs": [
+      "Travel just one hundred kilometers north from Nepal's southern plains to the rain-shadow passes of the Himalaya, and the elevation rises by more than four thousand meters. Few countries compress such extraordinary ecological variety into so narrow a corridor. That vertical geography is written directly onto the country's everyday plate.",
+      "Though outsiders often speak of dal bhat as a single dish, inside Nepal it functions as an adaptable grammar. In the fertile Terai, aromatic long-grain rice meets yellow split pigeon peas, mustard-tempered seasonal gourds, and sharp raw mango pickles. Climb into the terraced mid-hills and black lentils (maas), stir-fried rayo mustard greens, tangy fermented bamboo shoots (tama), and roasted tomato-timur achar take center stage.",
+      "Higher still—where terraced paddies give way to barley, millet, and buckwheat—rice yields to dhido, a hand-stirred grain porridge eaten without chewing, dipped directly into steaming bowls of gundruk ko jhol and melted ghee. Even the cooking vessels tell a story: heavy hammered kansa (bell-metal bronze) and brass plates retain heat in cool mountain homes and are polished daily with ash or lemon until they gleam.",
+      "What unites every regional thali is balance—warm starch, protein-rich lentils, bitter-green saag, crisp seasonal tarkari, and a bright acidic achar—eaten twice a day to sustain long walks across mountain ridges and fields."
+    ],
+    "relatedDishes": ["dal-bhat-tarkari", "dhido-gundruk", "thakali-khana"]
+  },
+  {
+    "slug": "architecture-of-newar-bhoj",
+    "category": "Community Food Heritage",
+    "title": "Seated in Rows on Stitched Leaves: The Living Ritual of the Newar Bhoj",
+    "nepaliSubtitle": "नेवारी भ्वय् र समय् बजिको परम्परा",
+    "readTime": "6 min read",
+    "image": "/images/samay-baji.webp",
+    "imageSmall": "/images/samay-baji-640.webp",
+    "excerpt": "In the courtyards of Kathmandu, Patan, and Bhaktapur, a ceremonial feast is a choreographed sequence of flavours, textures, and community solidarity served upon hand-stitched sal leaves.",
+    "paragraphs": [
+      "Walk through a quiet brick courtyard (bahal) in Patan or Bhaktapur during a festival afternoon and you may see long woven straw mats (sukul) rolled out across the paving stones. Guests sit shoulder-to-shoulder in unbroken lines, each before a circular plate stitched together from green sal leaves with bamboo slivers—the lapte.",
+      "Unlike meals where every course arrives together, a traditional Newar bhoye (feast) unfolds as a deliberate culinary progression. Servers move swiftly down the row carrying brass basins and clay jugs, placing first a generous foundation of beaten rice (chiura), then smoky charred choila, spiced black soybeans, potato-and-bamboo-shoot curry (aloo tama), warm lentil bara, marinated greens, and cooling spiced curd—finishing with sweet Bhaktapur juju dhau and a tiny cleansing bite of bitter green peas or ginger.",
+      "Alongside the feast sits Samay Baji, the auspicious platter served at weddings, temple jatras, and seasonal transitions. Every element carries practical and symbolic purpose: beaten rice sustains travelers and farmers, ginger (palu) warms digestion, black soybeans offer grounding crunch, and lentil wo honors longevity and good fortune.",
+      "Far from museum relics, these recipes remain vibrant in family kitchens and neighborhood bhattis—testament to a valley civilization that turned agriculture, craftsmanship, and hospitality into an art form."
+    ],
+    "relatedDishes": ["samay-baji", "yomari", "bara", "choila", "juju-dhau"]
+  },
+  {
+    "slug": "himalayan-fermentation",
+    "category": "Traditional Preparation",
+    "title": "Sun, Earthenware, and Time: The Quiet Science of Nepali Fermentation",
+    "nepaliSubtitle": "गुन्द्रुक, सिन्की, तामा र किनेमाको कला",
+    "readTime": "5 min read",
+    "image": "/images/gundruk-ko-jhol.webp",
+    "imageSmall": "/images/gundruk-ko-jhol-640.webp",
+    "excerpt": "Long before refrigeration reached mountain villages, Nepali cooks mastered non-salted lactic and alkaline fermentation to turn fleeting harvests into deeply savoury pantry staples.",
+    "paragraphs": [
+      "In the steep hills of Nepal, winter brings a brief bounty of lush rayo mustard greens, crisp radishes, and tender young bamboo shoots—followed by dry months when fresh produce grows scarce. Centuries ago, rural households perfected natural fermentation methods that preserved not only nourishment, but extraordinary complexity of flavour.",
+      "Gundruk is perhaps the most remarkable: unlike European sauerkraut or Korean kimchi, it is fermented completely without salt. Wilted mustard or radish leaves are bruised, pressed firmly into clay vessels or straw-lined earthen pits, and left to ferment gently in their own natural lactic flora for one to two weeks before being spread on woven bamboo trays to dry in the mountain sun.",
+      "The same ingenuity produced sinki (fermented shredded radish taproot with an even sharper tang), tama (young bamboo shoots fermented in earthen pots to create the haunting sour note of aloo tama), and eastern Nepal's kinema—boiled soybeans wrapped in fern or banana leaves near the hearth until naturally fermented with Bacillus subtilis into an intensely savoury, nutty protein.",
+      "Today, these humble preserved ingredients remain the soul of Nepali taste: proof that scarcity and seasonal patience often yield the richest flavours in the kitchen."
+    ],
+    "relatedDishes": ["gundruk-ko-jhol", "aloo-tama", "kinema", "dhido-gundruk"]
+  },
+  {
+    "slug": "thakali-trade-route-kitchens",
+    "category": "Culture & Trade",
+    "title": "Copper Kettles Along the Kali Gandaki: Inside the Thakali Kitchen",
+    "nepaliSubtitle": "कालीगण्डकीको बाटो र थकाली भान्सा",
+    "readTime": "4 min read",
+    "image": "/images/thakali-khana.webp",
+    "imageSmall": "/images/thakali-khana-640.webp",
+    "excerpt": "How caravans carrying Tibetan salt and lowland grain forged Nepal's gold standard of culinary precision, gleaming brassware, and warm mountain hospitality.",
+    "paragraphs": [
+      "Carved between the towering eight-thousand-meter peaks of Annapurna and Dhaulagiri, the Kali Gandaki gorge served for centuries as one of the great footpaths linking Tibet and the Indian plains. Along its narrow stone trails, the Thakali people of Thak Khola became master traders—and renowned innkeepers.",
+      "Inside a traditional Thakali home, the kitchen (bhansa) is the heart of honor. Shelves lined with mirror-bright copper water jugs (gagri) and brass plates reflect the light of the hearth. Travelers arriving windburned from high passes were greeted with hot buckwheat pancakes, steaming black lentil dal finished with sizzling ghee and wild alpine jimbu, crisp fried Mustang potatoes, and a sharp pinch of ground timur chili chutney.",
+      "What sets Thakali cooking apart is neither excess spice nor elaborate sauces, but disciplined timing and immaculate ingredients. Black lentils (maas) are simmered slowly—traditionally in cast-iron vessels that deepen their hue—until velvety without turning heavy. Ghee is poured tableside so its nutty perfume rises immediately with the steam of the rice.",
+      "From Pokhara and Kathmandu to high mountain lodges, the Thakali thali endures as an emblem of Nepali care: honest food, served generously, in vessels treated with pride."
+    ],
+    "relatedDishes": ["thakali-khana", "dhido-gundruk", "sukuti", "chiya"]
+  }
+]
