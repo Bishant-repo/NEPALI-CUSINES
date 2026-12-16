@@ -4,18 +4,21 @@
     "name": "Steamed Momo",
     "nepaliName": "म:म:",
     "category": "Street Food",
-    "categories": ["Street Food", "Traditional"],
+    "categories": [
+      "Street Food",
+      "Traditional"
+    ],
     "region": "Kathmandu Valley & Himalayan Belt",
     "regionSlug": "kathmandu-hills",
     "featured": true,
     "popular": true,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting hand-pleated Nepali steamed Momo dumplings in a tiered metal steamer alongside tomato-sesame-timur achar",
-    "photoCaption": "Archival Plate XVIII — Delicately pleated dumplings steamed in tiered aluminum baskets and served with roasted tomato-sesame-timur achar.",
+    "image": "/images/momo.webp",
+    "imageSmall": "/images/momo-640.webp",
+    "alt": "Editorial food photograph of hand-pleated Nepali steamed Momo dumplings in a tiered metal steamer alongside tomato-sesame-timur achar",
+    "photoCaption": "Delicately pleated dumplings steamed in tiered aluminum baskets and served with roasted tomato-sesame-timur achar.",
     "plateNumber": "XVIII",
     "plateVariant": "momo",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "50 mins",
     "cookTime": "15 mins",
     "servings": "4 (32 dumplings)",
@@ -44,26 +47,36 @@
       "Kathmandu's iconic old-school buff momo shops often add a small touch of warm fat or bone broth into the mince so every bite bursts with savoury juice.",
       "Regional variations abound: pan-seared Kothey Momo, soup-drenched Jhol Momo, chili-tossed C-Momo, and open-topped Tibetan-style momos."
     ],
-    "relatedSlugs": ["jhol-momo", "c-momo", "thukpa", "sekuwa"],
-    "keyIngredients": ["timur", "nepali-spices"]
+    "relatedSlugs": [
+      "jhol-momo",
+      "c-momo",
+      "thukpa",
+      "sekuwa"
+    ],
+    "keyIngredients": [
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "jhol-momo",
     "name": "Jhol Momo",
     "nepaliName": "झोल म:म:",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": true,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting Nepali Jhol Momo dumplings steeped in a generous bowl of tangy spiced sesame-tomato-timur broth",
-    "photoCaption": "Archival Plate XIX — Steamed dumplings steeped in a generous pool of tangy, nutty sesame-soybean-tomato broth bright with timur.",
+    "image": "/images/jhol-momo.webp",
+    "imageSmall": "/images/jhol-momo-640.webp",
+    "alt": "Editorial food photograph of Nepali Jhol Momo dumplings steeped in a generous bowl of tangy spiced sesame-tomato-timur broth",
+    "photoCaption": "Steamed dumplings steeped in a generous pool of tangy, nutty sesame-soybean-tomato broth bright with timur.",
     "plateNumber": "XIX",
     "plateVariant": "jholmomo",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "45 mins",
     "cookTime": "20 mins",
     "servings": "4",
@@ -92,26 +105,36 @@
       "Traditional Kathmandu jhol often uses dried lapsi (Nepali hog plum) powder for a clean fruity tartness distinct from vinegar.",
       "Some eateries serve jhol chilled over piping-hot dumplings, creating a striking contrast in temperature."
     ],
-    "relatedSlugs": ["momo", "c-momo", "thukpa", "chatpate"],
-    "keyIngredients": ["timur", "nepali-spices"]
+    "relatedSlugs": [
+      "momo",
+      "c-momo",
+      "thukpa",
+      "chatpate"
+    ],
+    "keyIngredients": [
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "c-momo",
     "name": "C-Momo (Chilli Momo)",
     "nepaliName": "सी म:म:",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Urban Nepal (Kathmandu & Pokhara)",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting fiery Nepali C-Momo crisp-fried dumplings tossed with bell peppers, red onions, and glossy chili-garlic glaze",
-    "photoCaption": "Archival Plate XX — Crisp-fried momos wok-tossed with red onions, bell peppers, garlic, and fiery glossy chili sauce.",
+    "image": "/images/c-momo.webp",
+    "imageSmall": "/images/c-momo-640.webp",
+    "alt": "Editorial food photograph of fiery Nepali C-Momo crisp-fried dumplings tossed with bell peppers, red onions, and glossy chili-garlic glaze",
+    "photoCaption": "Crisp-fried momos wok-tossed with red onions, bell peppers, garlic, and fiery glossy chili sauce.",
     "plateNumber": "XX",
     "plateVariant": "cmomo",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "30 mins",
     "cookTime": "15 mins",
     "servings": "4",
@@ -139,26 +162,35 @@
       "Nearly every neighborhood eatery in Nepal has its own heat level and glaze balance—ranging from dry-tossed to saucy.",
       "Using day-steamed or lightly chilled momos before quick frying yields the crispest shell."
     ],
-    "relatedSlugs": ["momo", "jhol-momo", "chowmein", "sekuwa"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "momo",
+      "jhol-momo",
+      "chowmein",
+      "sekuwa"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "chatpate",
     "name": "Chatpate",
     "nepaliName": "चटपटे",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Nationwide Street Corners & Terai",
     "regionSlug": "terai",
     "featured": false,
     "popular": true,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting Nepali Chatpate spiced puffed rice salad served in a folded paper cone with green chilies, lime, and roasted peanuts",
-    "photoCaption": "Archival Plate XXI — Crisp puffed rice hand-tossed to order with diced potato, red onion, toasted peanuts, mustard oil, and fresh lime in a paper cone.",
+    "image": "/images/chatpate.webp",
+    "imageSmall": "/images/chatpate-640.webp",
+    "alt": "Editorial food photograph of Nepali Chatpate spiced puffed rice salad served in a folded paper cone with green chilies, lime, and roasted peanuts",
+    "photoCaption": "Crisp puffed rice hand-tossed to order with diced potato, red onion, toasted peanuts, mustard oil, and fresh lime in a paper cone.",
     "plateNumber": "XXI",
     "plateVariant": "chatpate",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "15 mins",
     "cookTime": "0 mins",
     "servings": "4",
@@ -187,26 +219,35 @@
       "Black salt (bire nun) and a few drops of unheated mustard oil give Nepali chatpate its distinctive tangy-pungent kick.",
       "Vendors customize every cone on the spot—'piro' (extra spicy), 'amilo' (extra sour), or mild."
     ],
-    "relatedSlugs": ["pani-puri", "samosa", "chowmein", "lassi"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "pani-puri",
+      "samosa",
+      "chowmein",
+      "lassi"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "pani-puri",
     "name": "Pani Puri",
     "nepaliName": "पानीपुरी",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Terai & Urban Bazaars",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting crisp hollow Nepali Pani Puri shells stuffed with spiced potato and chickpeas beside a bowl of chilled mint-tamarind water",
-    "photoCaption": "Archival Plate XXII — Feather-light hollow semolina spheres stuffed with spiced potato and dipped in chilled mint-tamarind-black-salt water.",
+    "image": "/images/pani-puri.webp",
+    "imageSmall": "/images/pani-puri-640.webp",
+    "alt": "Editorial food photograph of crisp hollow Nepali Pani Puri shells stuffed with spiced potato and chickpeas beside a bowl of chilled mint-tamarind water",
+    "photoCaption": "Feather-light hollow semolina spheres stuffed with spiced potato and dipped in chilled mint-tamarind-black-salt water.",
     "plateNumber": "XXII",
     "plateVariant": "panipuri",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "30 mins",
     "cookTime": "15 mins",
     "servings": "4 (24 puris)",
@@ -232,15 +273,25 @@
       "Many Nepali street vendors blend tangy Himalayan lapsi (hog plum) into the spiced water alongside tamarind.",
       "The rhythmic tapping of the vendor's thumb cracking each hollow shell is one of the defining sounds of Nepali bazaars."
     ],
-    "relatedSlugs": ["chatpate", "samosa", "lassi", "chowmein"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "chatpate",
+      "samosa",
+      "lassi",
+      "chowmein"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "sekuwa",
     "name": "Sekuwa",
     "nepaliName": "सेकुवा",
     "category": "Street Food",
-    "categories": ["Street Food", "Traditional"],
+    "categories": [
+      "Street Food",
+      "Traditional"
+    ],
     "region": "Eastern Nepal & Kathmandu Valley",
     "regionSlug": "eastern",
     "featured": true,
@@ -280,26 +331,36 @@
       "In Dharan and eastern Nepal, pork sekuwa (sungur ko sekuwa) roasted over sal-wood charcoal is legendary.",
       "The word 'sekuwa' comes directly from the Nepali verb 'seknu'—to roast directly over open embers."
     ],
-    "relatedSlugs": ["sukuti", "choila", "tongba", "momo"],
-    "keyIngredients": ["timur", "nepali-spices"]
+    "relatedSlugs": [
+      "sukuti",
+      "choila",
+      "tongba",
+      "momo"
+    ],
+    "keyIngredients": [
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "chowmein",
     "name": "Nepali Chowmein",
     "nepaliName": "चाउमिन",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Nationwide Urban & Hill Cafés",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting wok-fried Nepali Chowmein stir-fried noodles tossed with crisp cabbage, carrots, onions, and bright tomato-timur achar",
-    "photoCaption": "Archival Plate XXIV — Wok-seared yellow noodles tossed with crisp shredded cabbage, carrot, turmeric, and local Nepali spice masala.",
+    "image": "/images/chowmein.webp",
+    "imageSmall": "/images/chowmein-640.webp",
+    "alt": "Editorial food photograph of wok-fried Nepali Chowmein stir-fried noodles tossed with crisp cabbage, carrots, onions, and bright tomato-timur achar",
+    "photoCaption": "Wok-seared yellow noodles tossed with crisp shredded cabbage, carrot, turmeric, and local Nepali spice masala.",
     "plateNumber": "XXIV",
     "plateVariant": "chowmein",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "20 mins",
     "cookTime": "15 mins",
     "servings": "4",
@@ -328,26 +389,35 @@
       "The addition of a pinch of turmeric and cumin-coriander spice—plus tomato achar on the side—immediately distinguishes Nepali chowmein from Chinese or Western stir-fries.",
       "Along Annapurna and Everest trails, freshly wok-fried vegetable or egg chowmein is a classic lunch after morning ascents."
     ],
-    "relatedSlugs": ["momo", "c-momo", "thukpa", "chatpate"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "momo",
+      "c-momo",
+      "thukpa",
+      "chatpate"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "samosa",
     "name": "Nepali Samosa",
     "nepaliName": "समोसा",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Terai & Urban Tea Shops",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting flaky golden triangular Nepali Samosas served beside spiced potato-pea tarkari and fresh mint-tomato achar",
-    "photoCaption": "Archival Plate XXV — Flaky carom-scented pastry pyramids stuffed with spiced potato and green peas, served with warm tarkari or tangy achar.",
+    "image": "/images/samosa.webp",
+    "imageSmall": "/images/samosa-640.webp",
+    "alt": "Editorial food photograph of flaky golden triangular Nepali Samosas served beside spiced potato-pea tarkari and fresh mint-tomato achar",
+    "photoCaption": "Flaky carom-scented pastry pyramids stuffed with spiced potato and green peas, served with warm tarkari or tangy achar.",
     "plateNumber": "XXV",
     "plateVariant": "samosa",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "35 mins",
     "cookTime": "25 mins",
     "servings": "12 samosas",
@@ -375,26 +445,36 @@
       "Slow frying at moderate heat—rather than scorching hot oil—is the artisan secret behind a crisp, flaky pastry that stays crunchy for hours.",
       "In Kathmandu sweet shops, samosa paired with warm jerry (jalebi) and swari forms a beloved classic breakfast."
     ],
-    "relatedSlugs": ["chiya", "chatpate", "pani-puri", "sel-roti"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "chiya",
+      "chatpate",
+      "pani-puri",
+      "sel-roti"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "kheer",
     "name": "Kheer",
     "nepaliName": "खीर",
     "category": "Sweets & Desserts",
-    "categories": ["Sweets & Desserts", "Traditional"],
+    "categories": [
+      "Sweets & Desserts",
+      "Traditional"
+    ],
     "region": "Nationwide",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting creamy slow-simmered Nepali Kheer rice pudding garnished with crushed green cardamom, slivered almonds, raisins, and dried coconut in a brass bowl",
-    "photoCaption": "Archival Plate XXVI — Fragrant short-grain rice toasted gently in ghee and simmered patiently in whole milk with cardamom, coconut, and nuts.",
+    "image": "/images/kheer.webp",
+    "imageSmall": "/images/kheer-640.webp",
+    "alt": "Editorial food photograph of creamy slow-simmered Nepali Kheer rice pudding garnished with crushed green cardamom, slivered almonds, raisins, and dried coconut in a brass bowl",
+    "photoCaption": "Fragrant short-grain rice toasted gently in ghee and simmered patiently in whole milk with cardamom, coconut, and nuts.",
     "plateNumber": "XXVI",
     "plateVariant": "kheer",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "15 mins",
     "cookTime": "50 mins",
     "servings": "6",
@@ -423,23 +503,34 @@
       "Briefly toasting the rice in pure ghee with whole cloves and bay leaf before adding milk gives Nepali kheer a deeper, warmer fragrance than plain boiled rice pudding.",
       "Pairing sweet kheer with spicy-sour aloo ko achar is a beloved Nepali contrast of flavours."
     ],
-    "relatedSlugs": ["sel-roti", "juju-dhau", "yomari", "chiya"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "sel-roti",
+      "juju-dhau",
+      "yomari",
+      "chiya"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "lassi",
     "name": "Kathmandu Lassi",
     "nepaliName": "लस्सी",
     "category": "Drinks & Beverages",
-    "categories": ["Drinks & Beverages", "Sweets & Desserts", "Street Food"],
+    "categories": [
+      "Drinks & Beverages",
+      "Sweets & Desserts",
+      "Street Food"
+    ],
     "region": "Kathmandu (Indrachowk) & Terai",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting rich Kathmandu Indrachowk Lassi served in a tall brass tumbler crowned with thick milk khuwa, cashews, raisins, and pistachios",
-    "photoCaption": "Archival Plate XXVII — Thick hand-churned curd whipped cool and crowned generously with crumbled khuwa milk solids, raisins, and roasted nuts.",
+    "image": "/images/lassi.webp",
+    "imageSmall": "/images/lassi-640.webp",
+    "alt": "Editorial food photograph of rich Kathmandu Indrachowk Lassi served in a tall brass tumbler crowned with thick milk khuwa, cashews, raisins, and pistachios",
+    "photoCaption": "Thick hand-churned curd whipped cool and crowned generously with crumbled khuwa milk solids, raisins, and roasted nuts.",
     "plateNumber": "XXVII",
     "plateVariant": "lassi",
     "aspect": "portrait",
@@ -469,15 +560,25 @@
       "At Indrachowk's landmark lassi stalls, patrons choose between plain lassi and 'special' lassi piled high with khuwa and nuts.",
       "In rural hills, a tangy unsweetened churned buttermilk cousin called Mohi is drunk daily after farm work."
     ],
-    "relatedSlugs": ["juju-dhau", "chiya", "kheer", "chatpate"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "juju-dhau",
+      "chiya",
+      "kheer",
+      "chatpate"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "chiya",
     "name": "Masala Chiya",
     "nepaliName": "मसला चिया",
     "category": "Drinks & Beverages",
-    "categories": ["Drinks & Beverages", "Traditional"],
+    "categories": [
+      "Drinks & Beverages",
+      "Traditional"
+    ],
     "region": "Ilam Tea Hills & Nationwide",
     "regionSlug": "eastern",
     "featured": false,
@@ -516,23 +617,33 @@
       "Ilam's misty eastern hills began cultivating tea in 1863, producing prized floral orthodox teas alongside everyday brisk CTC blends.",
       "Serving hot chiya in unglazed clay cups (matka chiya) imparts a subtle, comforting scent of rain-kissed earth."
     ],
-    "relatedSlugs": ["sel-roti", "samosa", "tongba", "lassi"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "sel-roti",
+      "samosa",
+      "tongba",
+      "lassi"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "tongba",
     "name": "Tongba & Traditional Beverages",
     "nepaliName": "तोङ्बा र स्थानीय पेय",
     "category": "Drinks & Beverages",
-    "categories": ["Drinks & Beverages", "Traditional"],
+    "categories": [
+      "Drinks & Beverages",
+      "Traditional"
+    ],
     "region": "Eastern Hills (Limbuwan) & Himalayan Regions",
     "regionSlug": "eastern",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting a traditional brass-banded wooden Tongba vessel with a bamboo pipsing straw alongside a steaming copper kettle",
-    "photoCaption": "Archival Plate XXIX — Fermented whole finger millet steeped in hot water inside a brass-banded wooden vessel and sipped slowly through a filtered bamboo straw.",
+    "image": "/images/tongba.webp",
+    "imageSmall": "/images/tongba-640.webp",
+    "alt": "Editorial food photograph of a traditional brass-banded wooden Tongba vessel with a bamboo pipsing straw alongside a steaming copper kettle",
+    "photoCaption": "Fermented whole finger millet steeped in hot water inside a brass-banded wooden vessel and sipped slowly through a filtered bamboo straw.",
     "plateNumber": "XXIX",
     "plateVariant": "tongba",
     "aspect": "portrait",
@@ -562,26 +673,36 @@
       "The word 'tongba' refers specifically to the drinking vessel itself, though it has come to name the entire warm millet ritual.",
       "Nepal's non-alcoholic traditional drinks—including churned buttermilk (mohi), spiced butter tea (suja), and mountain herb infusions—share the same deep link to highland climate."
     ],
-    "relatedSlugs": ["sekuwa", "sukuti", "kinema", "chiya"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "sekuwa",
+      "sukuti",
+      "kinema",
+      "chiya"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "thukpa",
     "name": "Himalayan Thukpa",
     "nepaliName": "थुक्पा",
     "category": "Traditional",
-    "categories": ["Traditional", "Street Food"],
+    "categories": [
+      "Traditional",
+      "Street Food"
+    ],
     "region": "Himalayan Highlands (Solukhumbu, Langtang, Mustang)",
     "regionSlug": "himalayan",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting a steaming stoneware bowl of Himalayan Thukpa noodle soup with mountain greens, ginger, and chili paste",
-    "photoCaption": "Archival Plate XXX — Hand-pulled or flat wheat noodles in a deeply warming spiced mountain broth bright with ginger, greens, and jimbu.",
+    "image": "/images/thukpa.webp",
+    "imageSmall": "/images/thukpa-640.webp",
+    "alt": "Editorial food photograph of a steaming stoneware bowl of Himalayan Thukpa noodle soup with mountain greens, ginger, and chili paste",
+    "photoCaption": "Hand-pulled or flat wheat noodles in a deeply warming spiced mountain broth bright with ginger, greens, and jimbu.",
     "plateNumber": "XXX",
     "plateVariant": "thukpa",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "20 mins",
     "cookTime": "30 mins",
     "servings": "4",
@@ -610,26 +731,38 @@
       "In Tibetan and Sherpa languages, 'thukpa' broadly refers to any soup or stew thickened with noodles, barley, or dumplings.",
       "A tiny pinch of dried jimbu or timur transforms plain broth into a distinctly Nepali mountain bowl."
     ],
-    "relatedSlugs": ["momo", "jhol-momo", "dhido-gundruk", "chowmein"],
-    "keyIngredients": ["jimbu", "timur", "chhurpi"]
+    "relatedSlugs": [
+      "momo",
+      "jhol-momo",
+      "dhido-gundruk",
+      "chowmein"
+    ],
+    "keyIngredients": [
+      "jimbu",
+      "timur",
+      "chhurpi"
+    ]
   },
   {
     "slug": "bagiya",
     "name": "Terai Bagiya",
     "nepaliName": "बगिया",
     "category": "Traditional",
-    "categories": ["Traditional", "Sweets & Desserts"],
+    "categories": [
+      "Traditional",
+      "Sweets & Desserts"
+    ],
     "region": "Terai Plains (Tharu & Maithili Heritage)",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting steamed crescent-shaped Terai Bagiya rice-flour dumplings filled with spiced lentils or sweet flaxseed and jaggery",
-    "photoCaption": "Archival Plate XXXI — Crescent-shaped steamed rice-flour dumplings from the Tharu and Maithili kitchens of Nepal's southern plains.",
+    "image": "/images/bagiya.webp",
+    "imageSmall": "/images/bagiya-640.webp",
+    "alt": "Editorial food photograph of steamed crescent-shaped Terai Bagiya rice-flour dumplings filled with spiced lentils or sweet flaxseed and jaggery",
+    "photoCaption": "Crescent-shaped steamed rice-flour dumplings from the Tharu and Maithili kitchens of Nepal's southern plains.",
     "plateNumber": "XXXI",
     "plateVariant": "bagiya",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "35 mins",
     "cookTime": "20 mins",
     "servings": "14 dumplings",
@@ -656,26 +789,35 @@
       "Because bagiya is steamed without oil and made purely from rice flour, it is naturally light, gluten-free, and gentle on digestion.",
       "Its seasonal timing and scalded rice-flour craft mirror Newari Yomari—two regional expressions of Nepal's rice harvest gratitude."
     ],
-    "relatedSlugs": ["yomari", "kheer", "chatpate", "dal-bhat-tarkari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "yomari",
+      "kheer",
+      "chatpate",
+      "dal-bhat-tarkari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "kinema",
     "name": "Eastern Kinema Curry",
     "nepaliName": "किनेमा",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Eastern Nepal (Ilam, Panchthar, Dhankuta, Taplejung)",
     "regionSlug": "eastern",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting a rustic earthenware bowl of Eastern Nepali Kinema fermented soybean curry with fiery round dalle khursani chili and steamed rice",
-    "photoCaption": "Archival Plate XXXII — Naturally fermented eastern hill soybeans simmered with tomatoes, turmeric, and fiery dalle khursani chili.",
+    "image": "/images/kinema.webp",
+    "imageSmall": "/images/kinema-640.webp",
+    "alt": "Editorial food photograph of a rustic earthenware bowl of Eastern Nepali Kinema fermented soybean curry with fiery round dalle khursani chili and steamed rice",
+    "photoCaption": "Naturally fermented eastern hill soybeans simmered with tomatoes, turmeric, and fiery dalle khursani chili.",
     "plateNumber": "XXXII",
     "plateVariant": "kinema",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "15 mins",
     "cookTime": "25 mins",
     "servings": "4",
@@ -705,26 +847,37 @@
       "The word 'kinema' is widely linked to the Limbu term 'kinambaa,' combining 'ki' (fermented) and 'nambaa' (flavour/aroma).",
       "Natural Bacillus subtilis fermentation unlocks deep umami and makes soybeans easily digestible in high-hill diets."
     ],
-    "relatedSlugs": ["gundruk-ko-jhol", "aloo-tama", "tongba", "sekuwa"],
-    "keyIngredients": ["gundruk", "chhurpi", "nepali-spices"]
+    "relatedSlugs": [
+      "gundruk-ko-jhol",
+      "aloo-tama",
+      "tongba",
+      "sekuwa"
+    ],
+    "keyIngredients": [
+      "gundruk",
+      "chhurpi",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "chukauni",
     "name": "Palpali & Western Chukauni",
     "nepaliName": "चुकौनी",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Western & Far-Western Hills (Palpa, Syangja, Sudurpashchim)",
     "regionSlug": "far-western",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting a brass bowl of golden yogurt-and-potato Chukauni tempered with dark fenugreek seeds, turmeric, red onion, and green chili",
-    "photoCaption": "Archival Plate XXXIII — Cooling spiced curd folded with boiled potatoes and awakened by hot mustard oil tempered with fenugreek and turmeric.",
+    "image": "/images/chukauni.webp",
+    "imageSmall": "/images/chukauni-640.webp",
+    "alt": "Editorial food photograph of a brass bowl of golden yogurt-and-potato Chukauni tempered with dark fenugreek seeds, turmeric, red onion, and green chili",
+    "photoCaption": "Cooling spiced curd folded with boiled potatoes and awakened by hot mustard oil tempered with fenugreek and turmeric.",
     "plateNumber": "XXXIII",
     "plateVariant": "chukauni",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "15 mins",
     "cookTime": "10 mins",
     "servings": "4",
@@ -753,7 +906,14 @@
       "Because the yogurt is never cooked, the golden hue and warm aroma come entirely from the final sizzling tempering (jhanne) of turmeric and fenugreek.",
       "In Palpa's historic hill town of Tansen, Chukauni and black-lentil Batuk form an inseparable local pair."
     ],
-    "relatedSlugs": ["sel-roti", "gundruk-ko-jhol", "dal-bhat-tarkari", "dhido-gundruk"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "sel-roti",
+      "gundruk-ko-jhol",
+      "dal-bhat-tarkari",
+      "dhido-gundruk"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   }
 ]

@@ -31,8 +31,8 @@ export const categories = [
     title: 'Street Food',
     nepali: 'सडक परिकार',
     blurb: 'Steaming momo baskets, Boudha cold laphing, charcoal-grilled sekuwa skewers, tangy chatpate cones, and crisp samosas.',
-    image: '/images/sekuwa-detail.webp',
-    imageSmall: '/images/sekuwa-detail-640.webp',
+    image: '/images/momo.webp',
+    imageSmall: '/images/momo-640.webp',
   },
   {
     id: 'Sweets & Desserts',

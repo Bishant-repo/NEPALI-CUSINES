@@ -4,18 +4,21 @@
     "name": "Thekuwa",
     "nepaliName": "ठेकुवा",
     "category": "Sweets & Desserts",
-    "categories": ["Sweets & Desserts", "Traditional"],
+    "categories": [
+      "Sweets & Desserts",
+      "Traditional"
+    ],
     "region": "Terai Plains (Mithila & Bhojpuri Heritage)",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting crisp golden hand-stamped Nepali Thekuwa cookies made with whole wheat, dark jaggery, fennel, and ghee for Chhath Parva",
-    "photoCaption": "Archival Plate XXXIV — Crisp whole-wheat and dark jaggery cookies pressed on carved wooden molds and slow-fried in pure ghee for Chhath Parva.",
+    "image": "/images/thekuwa.webp",
+    "imageSmall": "/images/thekuwa-640.webp",
+    "alt": "Editorial food photograph of crisp golden hand-stamped Nepali Thekuwa cookies made with whole wheat, dark jaggery, fennel, and ghee for Chhath Parva",
+    "photoCaption": "Crisp whole-wheat and dark jaggery cookies pressed on carved wooden molds and slow-fried in pure ghee for Chhath Parva.",
     "plateNumber": "XXXIV",
     "plateVariant": "thekuwa",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "25 mins",
     "cookTime": "30 mins",
     "servings": "18 cookies",
@@ -45,26 +48,36 @@
       "Traditionally crafted on carved wooden blocks (sancha) bearing lotus, sun, and leaf patterns—each piece carrying visible hand-pressed artistry.",
       "Because the dough uses minimal water and slow frying in ghee, well-made thekuwa stays crisp and aromatic for several weeks without refrigeration."
     ],
-    "relatedSlugs": ["bagiya", "kheer", "sel-roti", "lakhamari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "bagiya",
+      "kheer",
+      "sel-roti",
+      "lakhamari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "khapse",
     "name": "Khapse",
     "nepaliName": "खप्से",
     "category": "Sweets & Desserts",
-    "categories": ["Sweets & Desserts", "Traditional"],
+    "categories": [
+      "Sweets & Desserts",
+      "Traditional"
+    ],
     "region": "Himalayan Highlands & Mid-Hills",
     "regionSlug": "himalayan",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting crisp golden hand-twisted Himalayan Khapse pastries stacked for Lhosar celebrations",
-    "photoCaption": "Archival Plate XXXV — Hand-twisted ribbon pastries fried pale gold for Tamu, Sonam, and Gyalpo Lhosar family tables.",
+    "image": "/images/khapse.webp",
+    "imageSmall": "/images/khapse-640.webp",
+    "alt": "Editorial food photograph of crisp golden hand-twisted Himalayan Khapse pastries stacked for Lhosar celebrations",
+    "photoCaption": "Hand-twisted ribbon pastries fried pale gold for Tamu, Sonam, and Gyalpo Lhosar family tables.",
     "plateNumber": "XXXV",
     "plateVariant": "khapse",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "35 mins",
     "cookTime": "25 mins",
     "servings": "24 pastries",
@@ -93,26 +106,36 @@
       "Larger ornate khapse sheets are traditionally built into a tiered altar pyramid called a derkha, symbolizing abundance for the year ahead.",
       "Because they are only delicately sweetened, khapse pair equally well with salty yak-butter tea and sweet milk chiya."
     ],
-    "relatedSlugs": ["shyakpa", "thukpa", "sel-roti", "lakhamari"],
-    "keyIngredients": ["chhurpi", "nepali-spices"]
+    "relatedSlugs": [
+      "shyakpa",
+      "thukpa",
+      "sel-roti",
+      "lakhamari"
+    ],
+    "keyIngredients": [
+      "chhurpi",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "shyakpa",
     "name": "Shyakpa (Sherpa Stew)",
     "nepaliName": "श्याक्पा",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Solukhumbu & High Himalayas",
     "regionSlug": "himalayan",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting steaming Sherpa Shyakpa stew with hand-torn flat dough pieces, white radish, mountain potatoes, and leafy greens in a stoneware bowl",
-    "photoCaption": "Archival Plate XXXVI — Hearty Solukhumbu Sherpa stew thickened naturally with hand-torn flat dough strips, white radish, highland potatoes, and greens.",
+    "image": "/images/shyakpa.webp",
+    "imageSmall": "/images/shyakpa-640.webp",
+    "alt": "Editorial food photograph of steaming Sherpa Shyakpa stew with hand-torn flat dough pieces, white radish, mountain potatoes, and leafy greens in a stoneware bowl",
+    "photoCaption": "Hearty Solukhumbu Sherpa stew thickened naturally with hand-torn flat dough strips, white radish, highland potatoes, and greens.",
     "plateNumber": "XXXVI",
     "plateVariant": "shyakpa",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "25 mins",
     "cookTime": "40 mins",
     "servings": "4",
@@ -142,26 +165,38 @@
       "Hand-tearing irregular flat dough pieces releases gentle surface starch that makes Shyakpa richer and heartier than clear noodle soup.",
       "In high Khumbu villages, dried yak meat (sha kam) or local radish greens give winter Shyakpa deep savoury character."
     ],
-    "relatedSlugs": ["thukpa", "khapse", "dhido-gundruk", "momo"],
-    "keyIngredients": ["timur", "jimbu", "chhurpi"]
+    "relatedSlugs": [
+      "thukpa",
+      "khapse",
+      "dhido-gundruk",
+      "momo"
+    ],
+    "keyIngredients": [
+      "timur",
+      "jimbu",
+      "chhurpi"
+    ]
   },
   {
     "slug": "batuk",
     "name": "Batuk",
     "nepaliName": "बटुक",
     "category": "Traditional",
-    "categories": ["Traditional", "Street Food"],
+    "categories": [
+      "Traditional",
+      "Street Food"
+    ],
     "region": "Palpa & Western Hills (Magar Heritage)",
     "regionSlug": "far-western",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting crispy golden deep-fried ring-shaped Magar Batuk black-lentil fritters paired with cooling Palpali Chukauni",
-    "photoCaption": "Archival Plate XXXVII — Crisp golden deep-fried black-lentil and rice-bean rings from Magar and Palpali kitchens, traditionally paired with cooling yogurt Chukauni.",
+    "image": "/images/batuk.webp",
+    "imageSmall": "/images/batuk-640.webp",
+    "alt": "Editorial food photograph of crispy golden deep-fried ring-shaped Magar Batuk black-lentil fritters paired with cooling Palpali Chukauni",
+    "photoCaption": "Crisp golden deep-fried black-lentil and rice-bean rings from Magar and Palpali kitchens, traditionally paired with cooling yogurt Chukauni.",
     "plateNumber": "XXXVII",
     "plateVariant": "batuk",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "6 hrs soaking + 30 mins",
     "cookTime": "20 mins",
     "servings": "12 rings",
@@ -189,26 +224,35 @@
       "The slightly coarse grind from a traditional stone silauto traps tiny pockets of air, giving Batuk its crisp crunch and fluffy center.",
       "On the highway climbs above Butwal toward Tansen (Jordhara), roadside stalls serve piping-hot batuk straight from sizzling karais."
     ],
-    "relatedSlugs": ["chukauni", "bara", "sel-roti", "wo"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "chukauni",
+      "bara",
+      "sel-roti",
+      "wo"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "ghonghi",
     "name": "Ghonghi",
     "nepaliName": "घोंगी",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Terai Plains (Tharu & Madheshi Heritage)",
     "regionSlug": "terai",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting Tharu Ghonghi freshwater snails simmered in aromatic golden flaxseed and turmeric gravy served in a clay bowl",
-    "photoCaption": "Archival Plate XXXVIII — Indigenous Terai freshwater snails simmered in nutty roasted flaxseed (aalas), garlic, turmeric, and coriander gravy.",
+    "image": "/images/ghonghi.webp",
+    "imageSmall": "/images/ghonghi-640.webp",
+    "alt": "Editorial food photograph of Tharu Ghonghi freshwater snails simmered in aromatic golden flaxseed and turmeric gravy served in a clay bowl",
+    "photoCaption": "Indigenous Terai freshwater snails simmered in nutty roasted flaxseed (aalas), garlic, turmeric, and coriander gravy.",
     "plateNumber": "XXXVIII",
     "plateVariant": "ghonghi",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "24 hrs purging + 30 mins",
     "cookTime": "35 mins",
     "servings": "4",
@@ -237,26 +281,35 @@
       "Clipping the very tip of each snail's spiral tail creates airflow so the meat releases effortlessly when sipped.",
       "Ground roasted flaxseed (aalas) is the signature Terai thickener that distinguishes authentic Tharu Ghonghi from ordinary curries."
     ],
-    "relatedSlugs": ["bagiya", "thekuwa", "dal-bhat-tarkari", "aloo-tama"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "bagiya",
+      "thekuwa",
+      "dal-bhat-tarkari",
+      "aloo-tama"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "laphing",
     "name": "Laphing",
     "nepaliName": "लाफिङ",
     "category": "Street Food",
-    "categories": ["Street Food"],
+    "categories": [
+      "Street Food"
+    ],
     "region": "Boudhanath & Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": true,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting rolled glossy cold mung-bean Laphing noodles drizzled with fiery red chili-garlic oil, soy sauce, vinegar, and scallions",
-    "photoCaption": "Archival Plate XXXIX — Chilled, slippery mung-bean starch noodle rolls dressed in smoky chili-garlic oil, soy, vinegar, and crunchy toppings.",
+    "image": "/images/laphing.webp",
+    "imageSmall": "/images/laphing-640.webp",
+    "alt": "Editorial food photograph of rolled glossy cold mung-bean Laphing noodles drizzled with fiery red chili-garlic oil, soy sauce, vinegar, and scallions",
+    "photoCaption": "Chilled, slippery mung-bean starch noodle rolls dressed in smoky chili-garlic oil, soy, vinegar, and crunchy toppings.",
     "plateNumber": "XXXIX",
     "plateVariant": "laphing",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "4 hrs resting + 20 mins",
     "cookTime": "15 mins",
     "servings": "4",
@@ -285,26 +338,38 @@
       "Traditional Boudha stalls offer both yellow (turmeric-tinted) and pale white mung-bean sheets, served either dry-rolled or swimming in chilled soup (jhol).",
       "Nepal's unmistakable local twist adds a sprinkle of crunchy dry noodles or roasted soybeans inside the cold roll."
     ],
-    "relatedSlugs": ["jhol-momo", "momo", "thukpa", "chatpate"],
-    "keyIngredients": ["timur", "nepali-spices"]
+    "relatedSlugs": [
+      "jhol-momo",
+      "momo",
+      "thukpa",
+      "chatpate"
+    ],
+    "keyIngredients": [
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "jerry-swari",
     "name": "Jerry Swari",
     "nepaliName": "जेरी स्वारी",
     "category": "Sweets & Desserts",
-    "categories": ["Sweets & Desserts", "Street Food", "Newari"],
+    "categories": [
+      "Sweets & Desserts",
+      "Street Food",
+      "Newari"
+    ],
     "region": "Kathmandu Valley & Tansen Old Bazaars",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting crisp coiled saffron-amber Nepali Jerry beside delicate flaky puffed Swari flatbread and morning milk tea",
-    "photoCaption": "Archival Plate XL — Crisp cardamom-syrup Jerry coils torn and folded into paper-thin flaky Swari flatbread—an iconic Kathmandu Saturday breakfast.",
+    "image": "/images/jerry-swari.webp",
+    "imageSmall": "/images/jerry-swari-640.webp",
+    "alt": "Editorial food photograph of crisp coiled saffron-amber Nepali Jerry beside delicate flaky puffed Swari flatbread and morning milk tea",
+    "photoCaption": "Crisp cardamom-syrup Jerry coils torn and folded into paper-thin flaky Swari flatbread—an iconic Kathmandu Saturday breakfast.",
     "plateNumber": "XL",
     "plateVariant": "jerryswari",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "6 hrs batter ferment + 25 mins",
     "cookTime": "25 mins",
     "servings": "4",
@@ -331,7 +396,14 @@
       "Called 'Jerry' across Nepal (related to South Asian jalebi), its pairing with unsweetened flaky Swari is uniquely emblematic of Kathmandu and Palpa sweet shops.",
       "Many old-town patrons alternate bites of Jerry Swari with savory spiced potato-pea curry (chana tarkari) or gwaramari."
     ],
-    "relatedSlugs": ["chiya", "samosa", "sel-roti", "lakhamari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "chiya",
+      "samosa",
+      "sel-roti",
+      "lakhamari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   }
 ]

@@ -7,10 +7,22 @@
     "tagline": "Fifteen days of family reunion, slow-cooked spiced meats, crispy sel roti, and abundant harvest feasts.",
     "description": "Nepal's longest and most widely celebrated festival gathers extended families back to ancestral homes as the monsoon recedes. Kitchens fill with the aroma of mustard oil, whole spices, and simmering brass pots. Households prepare slow-cooked spiced goat curry (khasi ko masu), crisp rice-flour sel roti, beaten rice (chiura) with fresh curd, and tangy cucumber or radish pickles.",
     "signatureFoods": [
-      { "name": "Sel Roti", "slug": "sel-roti" },
-      { "name": "Dal Bhat & Festive Khasi Curry", "slug": "dal-bhat-tarkari" },
-      { "name": "Haku Choila", "slug": "choila" },
-      { "name": "Samay Baji", "slug": "samay-baji" }
+      {
+        "name": "Sel Roti",
+        "slug": "sel-roti"
+      },
+      {
+        "name": "Dal Bhat & Festive Khasi Curry",
+        "slug": "dal-bhat-tarkari"
+      },
+      {
+        "name": "Haku Choila",
+        "slug": "choila"
+      },
+      {
+        "name": "Samay Baji",
+        "slug": "samay-baji"
+      }
     ],
     "image": "/images/hero-nepali-feast.webp",
     "imageSmall": "/images/hero-nepali-feast-640.webp"
@@ -23,9 +35,18 @@
     "tagline": "The festival of lights, marigold garlands, and golden rings of freshly fried sel roti.",
     "description": "Over five luminous days honoring crows, dogs, cows, oxen, and the enduring bond between brothers and sisters on Bhai Tika, Nepali homes glow with clay oil lamps (diyo). Early mornings begin with pouring fermented rice batter into sizzling ghee to fry crisp rings of sel roti, paired with flaky fini roti, anarsa, spiced potato achar, and festive dried-fruit platters (bhai masala).",
     "signatureFoods": [
-      { "name": "Sel Roti", "slug": "sel-roti" },
-      { "name": "Lakhamari", "slug": "lakhamari" },
-      { "name": "Masala Chiya", "slug": "chiya" }
+      {
+        "name": "Sel Roti",
+        "slug": "sel-roti"
+      },
+      {
+        "name": "Lakhamari",
+        "slug": "lakhamari"
+      },
+      {
+        "name": "Masala Chiya",
+        "slug": "chiya"
+      }
     ],
     "image": "/images/sel-roti.webp",
     "imageSmall": "/images/sel-roti-640.webp"
@@ -38,12 +59,21 @@
     "tagline": "Riverside offerings to the setting and rising sun anchored by crisp, hand-stamped jaggery thekuwa.",
     "description": "Observed with luminous devotion across Nepal's Terai plains—especially around Janakpur's historic ponds and riverbanks—Chhath honors Surya (the Sun) and Chhathi Maiya after the autumn harvest. Devotees observe strict purification and prepare sacred prasad in pure ghee: crisp carved whole-wheat and dark jaggery Thekuwa, jaggery rice pudding (Rasiyaw), soaked spiced chickpeas, and bamboo baskets overflowing with seasonal fruits and sugarcane.",
     "signatureFoods": [
-      { "name": "Thekuwa", "slug": "thekuwa" },
-      { "name": "Kheer (Rasiyaw)", "slug": "kheer" },
-      { "name": "Terai Bagiya", "slug": "bagiya" }
+      {
+        "name": "Thekuwa",
+        "slug": "thekuwa"
+      },
+      {
+        "name": "Kheer (Rasiyaw)",
+        "slug": "kheer"
+      },
+      {
+        "name": "Terai Bagiya",
+        "slug": "bagiya"
+      }
     ],
-    "image": "/images/sel-roti.webp",
-    "imageSmall": "/images/sel-roti-640.webp"
+    "image": "/images/thekuwa.webp",
+    "imageSmall": "/images/thekuwa-640.webp"
   },
   {
     "slug": "yomari-punhi",
@@ -53,9 +83,18 @@
     "tagline": "Celebrating the newly harvested rice crop with steamed dumplings filled with warm chaku and sesame.",
     "description": "Observed on the full moon of Thinla (December) by the Newar community of the Kathmandu Valley, Yomari Punhi marks the conclusion of the rice harvest. Freshly milled new rice flour is hand-shaped into pointed fig-like vessels filled with melted sugarcane molasses (chaku) and toasted sesame—or sweet milk solids (khuwa)—steamed until pearlescent, and offered first to Annapurna, goddess of grain, before being shared warm on crisp winter evenings.",
     "signatureFoods": [
-      { "name": "Yomari", "slug": "yomari" },
-      { "name": "Samay Baji", "slug": "samay-baji" },
-      { "name": "Chatamari", "slug": "chatamari" }
+      {
+        "name": "Yomari",
+        "slug": "yomari"
+      },
+      {
+        "name": "Samay Baji",
+        "slug": "samay-baji"
+      },
+      {
+        "name": "Chatamari",
+        "slug": "chatamari"
+      }
     ],
     "image": "/images/yomari.webp",
     "imageSmall": "/images/yomari-640.webp"
@@ -68,10 +107,22 @@
     "tagline": "Welcoming longer days with warming ghee, molasses chaku, boiled yams, Magar batuk, and Tharu bagiya.",
     "description": "Marking the sun's northward journey at the heart of winter, Maghe Sankranti celebrates warming foods across Nepal's diverse communities. Hill households share dark chaku molasses, clarified ghee, sesame laddoo, and boiled forest yams (tarul). Magar families fry golden black-lentil batuk rings with sel roti, while Tharu communities across the Terai celebrate Maghi as their New Year with steamed bagiya, ghonghi, and festive curries.",
     "signatureFoods": [
-      { "name": "Batuk", "slug": "batuk" },
-      { "name": "Terai Bagiya", "slug": "bagiya" },
-      { "name": "Ghonghi", "slug": "ghonghi" },
-      { "name": "Dhido & Gundruk", "slug": "dhido-gundruk" }
+      {
+        "name": "Batuk",
+        "slug": "batuk"
+      },
+      {
+        "name": "Terai Bagiya",
+        "slug": "bagiya"
+      },
+      {
+        "name": "Ghonghi",
+        "slug": "ghonghi"
+      },
+      {
+        "name": "Dhido & Gundruk",
+        "slug": "dhido-gundruk"
+      }
     ],
     "image": "/images/dhido-gundruk.webp",
     "imageSmall": "/images/dhido-gundruk-640.webp"
@@ -84,13 +135,25 @@
     "tagline": "Himalayan New Year tables piled with twisted golden khapse, nine-ingredient guthuk, and steaming stews.",
     "description": "Celebrated across Nepal's mountain and hill communities—Tamu Lhosar by Gurungs in late December, Sonam Lhosar by Tamangs and western Sherpas, and Gyalpo Lhosar by Sherpa and Tibetan Buddhist communities in February/March—Lhosar welcomes renewal with prayer flags and hearthside hospitality. Families clean kitchens, gather on New Year's Eve over nine-ingredient noodle soup (Guthuk), and pile household altars high with crisp twisted Khapse pastries, butter tea, and barley chhyang.",
     "signatureFoods": [
-      { "name": "Khapse", "slug": "khapse" },
-      { "name": "Shyakpa (Sherpa Stew)", "slug": "shyakpa" },
-      { "name": "Himalayan Thukpa", "slug": "thukpa" },
-      { "name": "Sel Roti", "slug": "sel-roti" }
+      {
+        "name": "Khapse",
+        "slug": "khapse"
+      },
+      {
+        "name": "Shyakpa (Sherpa Stew)",
+        "slug": "shyakpa"
+      },
+      {
+        "name": "Himalayan Thukpa",
+        "slug": "thukpa"
+      },
+      {
+        "name": "Sel Roti",
+        "slug": "sel-roti"
+      }
     ],
-    "image": "/images/mustang-detail.webp",
-    "imageSmall": "/images/mustang-detail-640.webp"
+    "image": "/images/khapse.webp",
+    "imageSmall": "/images/khapse-640.webp"
   },
   {
     "slug": "sithi-nakha",
@@ -100,10 +163,22 @@
     "tagline": "Newar ecological celebration of stone spouts and wells, honored with six lentil varieties of wo and chatamari.",
     "description": "Observed on the sixth day of the bright fortnight of Jestha right before the summer monsoon arrives, Sithi Nakha is one of Nepal's oldest community environmental festivals. Neighborhoods gather at dawn to clear silt from historic stone water spouts (hitis), wells, and ponds. Afterward, families offer and feast upon protein-rich Newari delicacies—especially plain and topped Wo/Bara crafted from six distinct lentils alongside lacy rice-flour Chatamari.",
     "signatureFoods": [
-      { "name": "Wo", "slug": "wo" },
-      { "name": "Bara", "slug": "bara" },
-      { "name": "Chatamari", "slug": "chatamari" },
-      { "name": "Haku Choila", "slug": "choila" }
+      {
+        "name": "Wo",
+        "slug": "wo"
+      },
+      {
+        "name": "Bara",
+        "slug": "bara"
+      },
+      {
+        "name": "Chatamari",
+        "slug": "chatamari"
+      },
+      {
+        "name": "Haku Choila",
+        "slug": "choila"
+      }
     ],
     "image": "/images/bara.webp",
     "imageSmall": "/images/bara-640.webp"
@@ -116,12 +191,21 @@
     "tagline": "National Paddy Day—muddy terraces, planting songs, and cooling bowls of dahi chiura.",
     "description": "As the summer monsoon saturates Nepal's terraced hillsides and plains, farmers wade into flooded fields to transplant tender rice seedlings while singing traditional Asare folk songs. At midday, workers pause on the bunds to eat dahi chiura—crisp beaten rice folded into cool, thick curd (often Bhaktapur's juju dhau in the Valley) with ripe seasonal mangoes or a touch of sugar, giving steady energy without weighing down the body.",
     "signatureFoods": [
-      { "name": "Juju Dhau", "slug": "juju-dhau" },
-      { "name": "Dal Bhat Tarkari", "slug": "dal-bhat-tarkari" },
-      { "name": "Kathmandu Lassi", "slug": "lassi" }
+      {
+        "name": "Juju Dhau",
+        "slug": "juju-dhau"
+      },
+      {
+        "name": "Dal Bhat Tarkari",
+        "slug": "dal-bhat-tarkari"
+      },
+      {
+        "name": "Kathmandu Lassi",
+        "slug": "lassi"
+      }
     ],
-    "image": "/images/dal-bhat-tarkari.webp",
-    "imageSmall": "/images/dal-bhat-tarkari-640.webp"
+    "image": "/images/juju-dhau.webp",
+    "imageSmall": "/images/juju-dhau-640.webp"
   },
   {
     "slug": "janai-purnima",
@@ -131,9 +215,18 @@
     "tagline": "Nine sprouted legumes simmered into a restorative soup after weeks of monsoon field labor.",
     "description": "On the full moon of Shrawan, households across Nepal soak and sprout nine varieties of beans and pulses for several days before cooking them into kwati—an aromatic, warming broth tempered with carom seeds (jwano), garlic, ginger, and turmeric. Celebrated as Kwati Punhi (or Gunhu Punhi) in the Kathmandu Valley, the dish restores vitality at the humid height of the monsoon.",
     "signatureFoods": [
-      { "name": "Kwati", "slug": "kwati" },
-      { "name": "Aloo Tama", "slug": "aloo-tama" },
-      { "name": "Wo", "slug": "wo" }
+      {
+        "name": "Kwati",
+        "slug": "kwati"
+      },
+      {
+        "name": "Aloo Tama",
+        "slug": "aloo-tama"
+      },
+      {
+        "name": "Wo",
+        "slug": "wo"
+      }
     ],
     "image": "/images/kwati.webp",
     "imageSmall": "/images/kwati-640.webp"
@@ -146,12 +239,24 @@
     "tagline": "Crimson saris, monsoon songs, and joyous late-evening Dar feasts of cardamom kheer and spiced potatoes.",
     "description": "On the eve of Haritalika Teej—known as Dar Khane Din—women gather in maternal homes dressed in vibrant red and green to sing, dance, and share a generous late-evening meal before the following day's fast. Traditional Dar tables celebrate rich, comforting Nepali home cooking: slow-simmered cardamom Kheer, fragrant ghee-toasted rice (Dhakane), spicy sesame potato achar, tender seasonal vegetables, thick curd, and sweet seasonal fruit.",
     "signatureFoods": [
-      { "name": "Kheer", "slug": "kheer" },
-      { "name": "Sel Roti", "slug": "sel-roti" },
-      { "name": "Palpali Chukauni", "slug": "chukauni" },
-      { "name": "Masala Chiya", "slug": "chiya" }
+      {
+        "name": "Kheer",
+        "slug": "kheer"
+      },
+      {
+        "name": "Sel Roti",
+        "slug": "sel-roti"
+      },
+      {
+        "name": "Palpali Chukauni",
+        "slug": "chukauni"
+      },
+      {
+        "name": "Masala Chiya",
+        "slug": "chiya"
+      }
     ],
-    "image": "/images/chiya-detail.webp",
-    "imageSmall": "/images/chiya-detail-640.webp"
+    "image": "/images/kheer.webp",
+    "imageSmall": "/images/kheer-640.webp"
   }
 ]

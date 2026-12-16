@@ -4,7 +4,9 @@
     "name": "Dal Bhat Tarkari",
     "nepaliName": "दाल भात तरकारी",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Nationwide (Mid-Hills & Valleys)",
     "regionSlug": "kathmandu-hills",
     "featured": true,
@@ -48,15 +50,26 @@
       "Trekkers and mountain porters affectionately summarize the meal's sustaining balance in the phrase 'Dal Bhat power, 24 hour.'",
       "Traditional brass (kansa) thalis are valued for retaining warmth in cool hill homes and are considered auspicious vessels for daily meals."
     ],
-    "relatedSlugs": ["thakali-khana", "dhido-gundruk", "gundruk-ko-jhol", "aloo-tama"],
-    "keyIngredients": ["gundruk", "timur", "nepali-spices"]
+    "relatedSlugs": [
+      "thakali-khana",
+      "dhido-gundruk",
+      "gundruk-ko-jhol",
+      "aloo-tama"
+    ],
+    "keyIngredients": [
+      "gundruk",
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "dhido-gundruk",
     "name": "Dhido & Gundruk",
     "nepaliName": "ढिँडो र गुन्द्रुक",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Mid-Hills, Mustang & Himalayan Belt",
     "regionSlug": "himalayan",
     "featured": true,
@@ -98,15 +111,26 @@
       "Skilled cooks judge dhido by how effortlessly it releases from the iron karai without leaving a single scorched crumb.",
       "Both sweet buckwheat (mithe phapar) and slightly nutty bitter buckwheat (tite phapar) are prized in Mustang and Thakali kitchens."
     ],
-    "relatedSlugs": ["gundruk-ko-jhol", "thakali-khana", "dal-bhat-tarkari", "thukpa"],
-    "keyIngredients": ["buckwheat", "gundruk", "timur"]
+    "relatedSlugs": [
+      "gundruk-ko-jhol",
+      "thakali-khana",
+      "dal-bhat-tarkari",
+      "thukpa"
+    ],
+    "keyIngredients": [
+      "buckwheat",
+      "gundruk",
+      "timur"
+    ]
   },
   {
     "slug": "thakali-khana",
     "name": "Thakali Khana",
     "nepaliName": "थकाली खाना",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Thak Khola (Mustang) & Kali Gandaki",
     "regionSlug": "thakali",
     "featured": true,
@@ -149,15 +173,26 @@
       "Traditionally, jimbu is never boiled in the lentils; blooming it briefly in hot ghee preserves its delicate alpine chive aroma.",
       "Cast-iron cooking gives Thakali kalo dal its characteristic deep slate-ebony hue."
     ],
-    "relatedSlugs": ["dal-bhat-tarkari", "dhido-gundruk", "sukuti", "gundruk-ko-jhol"],
-    "keyIngredients": ["jimbu", "timur", "buckwheat"]
+    "relatedSlugs": [
+      "dal-bhat-tarkari",
+      "dhido-gundruk",
+      "sukuti",
+      "gundruk-ko-jhol"
+    ],
+    "keyIngredients": [
+      "jimbu",
+      "timur",
+      "buckwheat"
+    ]
   },
   {
     "slug": "gundruk-ko-jhol",
     "name": "Gundruk ko Jhol",
     "nepaliName": "गुन्द्रुकको झोल",
     "category": "Traditional",
-    "categories": ["Traditional"],
+    "categories": [
+      "Traditional"
+    ],
     "region": "Mid-Hills & Mountain Villages",
     "regionSlug": "far-western",
     "featured": false,
@@ -199,15 +234,26 @@
       "Because gundruk ferments without salt, its clean sourness comes purely from natural Lactobacillus bacteria present on the fresh leaves.",
       "Different leaves yield distinct flavours: rayo (broad-leaf mustard) produces a richer broth, while mula (radish leaves) offers a sharper tang."
     ],
-    "relatedSlugs": ["dhido-gundruk", "aloo-tama", "dal-bhat-tarkari", "kinema"],
-    "keyIngredients": ["gundruk", "nepali-spices"]
+    "relatedSlugs": [
+      "dhido-gundruk",
+      "aloo-tama",
+      "dal-bhat-tarkari",
+      "kinema"
+    ],
+    "keyIngredients": [
+      "gundruk",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "kwati",
     "name": "Kwati",
     "nepaliName": "क्वाँटी",
     "category": "Traditional",
-    "categories": ["Traditional", "Newari"],
+    "categories": [
+      "Traditional",
+      "Newari"
+    ],
     "region": "Kathmandu Valley & Mid-Hills",
     "regionSlug": "kathmandu-hills",
     "featured": false,
@@ -249,15 +295,25 @@
       "Newar families also traditionally offer a portion of kwati to frogs in the rice fields on Byanja Nakegu (feeding the frogs) in gratitude for bringing monsoon rains.",
       "Carom seeds (jwano) are essential not only for their thyme-like warmth, but for aiding digestion of the rich mixed legumes."
     ],
-    "relatedSlugs": ["aloo-tama", "samay-baji", "gundruk-ko-jhol", "wo"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "aloo-tama",
+      "samay-baji",
+      "gundruk-ko-jhol",
+      "wo"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "sukuti",
     "name": "Sukuti",
     "nepaliName": "सुकुटी",
     "category": "Traditional",
-    "categories": ["Traditional", "Street Food"],
+    "categories": [
+      "Traditional",
+      "Street Food"
+    ],
     "region": "Hills, Eastern Nepal & Mustang",
     "regionSlug": "eastern",
     "featured": false,
@@ -300,15 +356,26 @@
       "Traditional hill households hang spiced meat strips above the wood-fired hearth (ageno), infusing them naturally with gentle hardwood smoke.",
       "In Mustang and high Himalayan regions, yak sukuti is prized for its deep mineral flavour."
     ],
-    "relatedSlugs": ["sekuwa", "choila", "tongba", "thakali-khana"],
-    "keyIngredients": ["timur", "nepali-spices"]
+    "relatedSlugs": [
+      "sekuwa",
+      "choila",
+      "tongba",
+      "thakali-khana"
+    ],
+    "keyIngredients": [
+      "timur",
+      "nepali-spices"
+    ]
   },
   {
     "slug": "aloo-tama",
     "name": "Aloo Tama",
     "nepaliName": "आलु तामा",
     "category": "Traditional",
-    "categories": ["Traditional", "Newari"],
+    "categories": [
+      "Traditional",
+      "Newari"
+    ],
     "region": "Mid-Hills & Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
@@ -350,15 +417,25 @@
       "Bamboo shoots are known as tama once fermented; unfermented fresh young shoots cooked in monsoon season are called tusa.",
       "The tangy fermentation profile requires no vinegar or tamarind—its natural acidity develops entirely through lactic fermentation."
     ],
-    "relatedSlugs": ["gundruk-ko-jhol", "kwati", "samay-baji", "dal-bhat-tarkari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "gundruk-ko-jhol",
+      "kwati",
+      "samay-baji",
+      "dal-bhat-tarkari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "sel-roti",
     "name": "Sel Roti",
     "nepaliName": "सेल रोटी",
     "category": "Traditional",
-    "categories": ["Traditional", "Sweets & Desserts"],
+    "categories": [
+      "Traditional",
+      "Sweets & Desserts"
+    ],
     "region": "Nationwide",
     "regionSlug": "kathmandu-hills",
     "featured": true,
@@ -400,15 +477,25 @@
       "The slightly coarse rice grind is what produces Sel Roti's signature delicate bubbles and lacy crunch.",
       "Skilled makers flip and lift hot sel roti effortlessly using a thin bamboo stick or iron skewer called a jhir."
     ],
-    "relatedSlugs": ["chiya", "yomari", "kheer", "lakhamari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "chiya",
+      "yomari",
+      "kheer",
+      "lakhamari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "chatamari",
     "name": "Chatamari",
     "nepaliName": "चतामरी",
     "category": "Newari",
-    "categories": ["Traditional", "Newari"],
+    "categories": [
+      "Traditional",
+      "Newari"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
@@ -450,15 +537,25 @@
       "Because chatamari is cooked covered on low heat rather than flipped, the rice base stays crisp underneath while the toppings gently steam above.",
       "Vegetarian versions use spiced peas, mushrooms, potato, or plain fresh herbs and cheese."
     ],
-    "relatedSlugs": ["bara", "samay-baji", "wo", "yomari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "bara",
+      "samay-baji",
+      "wo",
+      "yomari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "samay-baji",
     "name": "Samay Baji",
     "nepaliName": "समय् बजि",
     "category": "Newari",
-    "categories": ["Newari", "Traditional"],
+    "categories": [
+      "Newari",
+      "Traditional"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": true,
@@ -500,15 +597,26 @@
       "The word 'baji' is the Nepal Bhasa term for beaten rice (chiura), which forms the dry, portable foundation of Newar feasts.",
       "Even the raw julienned ginger (palu) serves a deliberate role, cleansing the palate and aiding digestion."
     ],
-    "relatedSlugs": ["choila", "bara", "wo", "yomari", "chatamari"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "choila",
+      "bara",
+      "wo",
+      "yomari",
+      "chatamari"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "yomari",
     "name": "Yomari",
     "nepaliName": "योमरी",
     "category": "Newari",
-    "categories": ["Newari", "Sweets & Desserts"],
+    "categories": [
+      "Newari",
+      "Sweets & Desserts"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": true,
@@ -549,15 +657,25 @@
       "During Yomari Punhi, special symbolic figurines of yomari dough are stored inside the household grain bin for four days as offerings to Annapurna, goddess of harvest.",
       "In Patan and Panauti, savoury lentil-filled versions (mayo yomari) are also cherished alongside the classic sweet chaku filling."
     ],
-    "relatedSlugs": ["samay-baji", "juju-dhau", "lakhamari", "sel-roti"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "samay-baji",
+      "juju-dhau",
+      "lakhamari",
+      "sel-roti"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "bara",
     "name": "Bara",
     "nepaliName": "बारा",
     "category": "Newari",
-    "categories": ["Newari", "Street Food"],
+    "categories": [
+      "Newari",
+      "Street Food"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": true,
@@ -598,15 +716,25 @@
       "Sithi Nakha, a pre-monsoon Newar festival honoring water sources and community well-cleaning, is traditionally celebrated by eating six varieties of lentil wo/bara.",
       "Green mung dal is also commonly used to make a lighter, emerald-tinted version called mung ko bara."
     ],
-    "relatedSlugs": ["wo", "chatamari", "samay-baji", "choila"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "wo",
+      "chatamari",
+      "samay-baji",
+      "choila"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "choila",
     "name": "Haku Choila",
     "nepaliName": "छोइला",
     "category": "Newari",
-    "categories": ["Newari", "Street Food"],
+    "categories": [
+      "Newari",
+      "Street Food"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
@@ -647,26 +775,36 @@
       "Traditional Newar cooks distinguish between Haku Choila (flame-roasted over straw or charcoal) and Mana Choila (boiled first, then marinated with spices and hot mustard oil).",
       "The deliberate darkening of fenugreek seeds in hot mustard oil creates a bittersweet smokiness central to Newar seasoning."
     ],
-    "relatedSlugs": ["samay-baji", "kachila", "sekuwa", "sukuti"],
-    "keyIngredients": ["nepali-spices", "timur"]
+    "relatedSlugs": [
+      "samay-baji",
+      "kachila",
+      "sekuwa",
+      "sukuti"
+    ],
+    "keyIngredients": [
+      "nepali-spices",
+      "timur"
+    ]
   },
   {
     "slug": "kachila",
     "name": "Kachila",
     "nepaliName": "कचिला",
     "category": "Newari",
-    "categories": ["Newari"],
+    "categories": [
+      "Newari"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial culinary plate depicting traditional Newari Kachila seasoned minced meat delicacy served in a shallow terracotta bowl with beaten rice",
-    "photoCaption": "Archival Plate XIV — Seasoned raw minced buffalo delicacy bloomed with hot fenugreek-mustard oil and fresh valley herbs.",
+    "image": "/images/kachila.webp",
+    "imageSmall": "/images/kachila-640.webp",
+    "alt": "Editorial food photograph of traditional Newari Kachila seasoned minced meat delicacy served in a shallow terracotta bowl with beaten rice",
+    "photoCaption": "Seasoned raw minced buffalo delicacy bloomed with hot fenugreek-mustard oil and fresh valley herbs.",
     "plateNumber": "XIV",
     "plateVariant": "kachila",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "25 mins",
     "cookTime": "5 mins",
     "servings": "4",
@@ -695,15 +833,26 @@
       "The name derives from 'kachi' (raw) and 'la' (meat) in Nepal Bhasa.",
       "Modern cooks sometimes lightly sear or smoke kachila over coals for guests who prefer cooked textures while preserving its vibrant spice profile."
     ],
-    "relatedSlugs": ["choila", "samay-baji", "bara", "wo"],
-    "keyIngredients": ["nepali-spices", "timur"]
+    "relatedSlugs": [
+      "choila",
+      "samay-baji",
+      "bara",
+      "wo"
+    ],
+    "keyIngredients": [
+      "nepali-spices",
+      "timur"
+    ]
   },
   {
     "slug": "wo",
     "name": "Wo",
     "nepaliName": "वः",
     "category": "Newari",
-    "categories": ["Newari", "Traditional"],
+    "categories": [
+      "Newari",
+      "Traditional"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
@@ -742,26 +891,36 @@
       "In Nepal Bhasa, black-lentil patties are called Maye Wo and green-mung patties are called Mu Wo.",
       "The simple ingredients—pure pulses, ginger, and mustard oil—make Wo naturally plant-based and deeply sustaining."
     ],
-    "relatedSlugs": ["bara", "samay-baji", "chatamari", "kwati"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "bara",
+      "samay-baji",
+      "chatamari",
+      "kwati"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "lakhamari",
     "name": "Lakhamari",
     "nepaliName": "लाखामरी",
     "category": "Newari",
-    "categories": ["Newari", "Sweets & Desserts"],
+    "categories": [
+      "Newari",
+      "Sweets & Desserts"
+    ],
     "region": "Kathmandu Valley",
     "regionSlug": "kathmandu-hills",
     "featured": false,
     "popular": false,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting intricate spiral and fish-shaped crisp glazed Newari Lakhamari wedding pastries on a brass platter",
-    "photoCaption": "Archival Plate XVI — Crisp hand-sculpted sweet lentil-and-flour wedding pastries coated in a delicate translucent sugar glaze.",
+    "image": "/images/lakhamari.webp",
+    "imageSmall": "/images/lakhamari-640.webp",
+    "alt": "Editorial food photograph of intricate spiral and fish-shaped crisp glazed Newari Lakhamari wedding pastries on a brass platter",
+    "photoCaption": "Crisp hand-sculpted sweet lentil-and-flour wedding pastries coated in a delicate translucent sugar glaze.",
     "plateNumber": "XVI",
     "plateVariant": "lakhamari",
-    "aspect": "landscape",
+    "aspect": "portrait",
     "prepTime": "45 mins",
     "cookTime": "30 mins",
     "servings": "16 pastries",
@@ -790,23 +949,33 @@
       "Wedding lakhamari can range from delicate bite-sized twists to monumental decorative rounds weighing over a kilogram.",
       "The addition of finely ground black lentil flour gives lakhamari its uniquely light, crisp-tender snap."
     ],
-    "relatedSlugs": ["sel-roti", "yomari", "juju-dhau", "kheer"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "sel-roti",
+      "yomari",
+      "juju-dhau",
+      "kheer"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   },
   {
     "slug": "juju-dhau",
     "name": "Juju Dhau",
     "nepaliName": "जुजु धौ",
     "category": "Sweets & Desserts",
-    "categories": ["Newari", "Sweets & Desserts"],
+    "categories": [
+      "Newari",
+      "Sweets & Desserts"
+    ],
     "region": "Bhaktapur (Kathmandu Valley)",
     "regionSlug": "kathmandu-hills",
     "featured": true,
     "popular": true,
-    "image": null,
-    "imageSmall": null,
-    "alt": "Archival editorial plate depicting Bhaktapur Juju Dhau King of Yogurt set in handmade unglazed red terracotta kataro clay pots",
-    "photoCaption": "Archival Plate XVII — Bhaktapur's custardy 'King of Yogurt,' slowly reduced from rich buffalo milk and cultured in porous red terracotta pots.",
+    "image": "/images/juju-dhau.webp",
+    "imageSmall": "/images/juju-dhau-640.webp",
+    "alt": "Editorial food photograph of Bhaktapur Juju Dhau King of Yogurt set in handmade unglazed red terracotta kataro clay pots",
+    "photoCaption": "Bhaktapur's custardy 'King of Yogurt,' slowly reduced from rich buffalo milk and cultured in porous red terracotta pots.",
     "plateNumber": "XVII",
     "plateVariant": "jujudhau",
     "aspect": "portrait",
@@ -837,7 +1006,14 @@
       "Authentic Bhaktapur Juju Dhau is so dense and velvety that a freshly set pot can briefly be tilted without spilling.",
       "The unglazed red clay pot (kataro) is made by Bhaktapur's Kumale potter community, linking two historic local crafts in one vessel."
     ],
-    "relatedSlugs": ["yomari", "lassi", "kheer", "samay-baji"],
-    "keyIngredients": ["nepali-spices"]
+    "relatedSlugs": [
+      "yomari",
+      "lassi",
+      "kheer",
+      "samay-baji"
+    ],
+    "keyIngredients": [
+      "nepali-spices"
+    ]
   }
 ]

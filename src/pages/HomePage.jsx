@@ -38,18 +38,18 @@ export function HomePage() {
   const sidePopularTop = getDishBySlug('thakali-khana');
   const sidePopularBottom = getDishBySlug('sel-roti');
   const lowerPopular = [
+    getDishBySlug('momo'),
     getDishBySlug('dhido-gundruk'),
     getDishBySlug('sekuwa'),
-    getDishBySlug('sukuti'),
   ].filter(Boolean);
 
   // Curated Newari editorial showcase
   const newariLead = getDishBySlug('samay-baji');
   const newariMosaic = [
     getDishBySlug('yomari'),
+    getDishBySlug('juju-dhau'),
     getDishBySlug('bara'),
     getDishBySlug('choila'),
-    getDishBySlug('chatamari'),
   ].filter(Boolean);
 
   const drawRandomDish = () => {
